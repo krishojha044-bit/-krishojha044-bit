@@ -1,6 +1,12 @@
 
 <div align="center">
 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=KRISH%20OJHA&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Aspiring%20AI%20Engineer%20%7C%20CSE%20%7C%20Data%20Science&descAlignY=58&descSize=18"/>
+
+</div>
+
+<div align="center">
+
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&duration=3000&pause=1000&color=00C9FF&center=true&vCenter=true&width=600&lines=Aspiring+AI+Engineer;CSE+%7C+Data+Science+Student;DSA+%7C+Python+%7C+Machine+Learning;Building+Projects+and+Learning+Every+Day" />
 
 <br/>
@@ -108,8 +114,22 @@
 
 <div align="center">
 
-## 🐍 My GitHub Contribution Graph
+</div>
 
-<img src="https://raw.githubusercontent.com/krishojha044-bit/krishojha044-bit/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" width="100%" />
+<div align="center">
+
+## 📈 Contribution Activity
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=krishojha044-bit&theme=tokyo-night&hide_border=true&area=true" width="100%" />
 
 </div>
+
+<div align="center">
+
+## 🐍 My GitHub Contribution Graph
+
+<img src="https://raw.githubusercontent.com/krishojha044-bit/-krishojha044-bit/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" width="100%" />
+
+</div>
+
+
