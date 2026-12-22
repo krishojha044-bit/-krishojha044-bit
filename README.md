@@ -38,19 +38,55 @@
 
 ## 🛠️ Tech Stack
 
-**Languages:** C++, Python, JavaScript
 
-**Web Development:** HTML, CSS, Node.js
+<h2 align="center">💻 Tech Stack & Tools</h2>
 
-**Data Science:** NumPy, Pandas, Matplotlib, SQL
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=cpp,python,js,html,css,nodejs,mongodb,mysql,git,github,vscode&perline=6" />
+
+</div>
 
 ## 📌 Featured Projects
 
-Coming Soon...
+<div align="center">
+
+<a href="https://github.com/krishojha044-bit/FSD-SEM-3">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=krishojha044-bit&repo=FSD-SEM-3&theme=tokyonight&hide_border=true" />
+</a>
+
+<a href="https://github.com/krishojha044-bit/dashapp">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=krishojha044-bit&repo=dashapp&theme=tokyonight&hide_border=true" />
+</a>
+
+<a href="https://github.com/krishojha044-bit/webde-workshop-sem-2">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=krishojha044-bit&repo=webde-workshop-sem-2&theme=tokyonight&hide_border=true" />
+</a>
+
+</div>
+
 
 ## 📫 Connect With Me
 
+
 - GitHub: [@krishojha044-bit](https://github.com/krishojha044-bit)
+
+<div align="center">
+
+<a href="https://github.com/krishojha044-bit">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/krish-ojha-b5920a3b1">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:krishojha044@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+</div>
+
 
 ---
 
